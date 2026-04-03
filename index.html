@@ -2,120 +2,184 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=.5">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ZONE 0</title>
-    <link rel="stylesheet" href="./node_modules/nes.css/css/nes.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet"> 
-    <!-- minify -->
-<link href="https://unpkg.com/nes.css@2.3.0/css/nes.min.css" rel="stylesheet" />
+    <link href="https://unpkg.com/nes.css@2.3.0/css/nes.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Press Start 2P', cursive;
+            background: #ffffff;
+            color: #000000;
+            padding: 20px;
+            line-height: 1.4;
+        }
+
+        /* Colorful Buttons */
+        .nes-btn.is-pink   { background-color: #ff69b4 !important; color: #fff !important; border-color: #ff69b4 !important; }
+        .nes-btn.is-purple { background-color: #c084fc !important; color: #fff !important; border-color: #c084fc !important; }
+        .nes-btn.is-green  { background-color: #4ade80 !important; color: #000 !important; border-color: #4ade80 !important; }
+        .nes-btn.is-yellow { background-color: #fde047 !important; color: #000 !important; border-color: #fde047 !important; }
+        .nes-btn.is-white  { background-color: #fff !important; color: #000 !important; border-color: #000 !important; font-weight: bold; }
+
+        .main-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 25px;
+            align-items: start;
+        }
+        @media (max-width: 900px) {
+            .main-layout {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .column-title {
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            color: #ff69b4;
+            text-align: center;
+        }
+
+        .section-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .module {
+            max-width: 800px;
+            margin: 40px auto;
+        }
+
+        .hero { text-align: center; margin-bottom: 40px; }
+        .footer { text-align: center; margin-top: 60px; color: #ff69b4; }
+
+        .nes-container {
+            background-color: #f5f5f5 !important;
+            border-color: #000;
+        }
+        .nes-container .title {
+            background-color: #f5f5f5 !important;
+            color: #000;
+        }
+
+        img.bowskull { width: 80px; height: auto; }
+        .nes-balloon { 
+            color: #000 !important; 
+            background-color: #fff !important;
+            max-width: 420px; 
+            margin: 0 auto; 
+        }
+    </style>
 </head>
 <body>
-    
 
-  <img src="bowskull.png"> <p class="nes-balloon from-left nes-pointer">Welcome, <span class="nes-text is-success">STARCHASER</span>!</p>   
+    <!-- HERO -->
+    <div class="hero">
+        <img src="https://charleshamilton.app/bowskull.png" alt="Bowskull" class="bowskull">
+        <p class="nes-balloon from-left nes-pointer">
+            Welcome, <span class="nes-text is-error">STARCHASER</span>!
+        </p>
+        <img src="https://charleshamilton.app/bowskull.png" alt="Bowskull" class="bowskull">
+    </div>
 
+    <div class="main-layout">
 
-  
-  
+        <!-- COLUMN 1: NEW MUSIC (placeholder for next update) -->
+        <div class="column">
+            <h3 class="column-title">New Music</h3>
+            <div class="section-stack">
+                <a class="nes-btn is-pink" href="https://drive.google.com/drive/folders/1CSpCc09YhTxf7eZ5wAtv_OikoKischaB">#therebirth†</a>
+            </div>
+        </div>
 
+        <!-- COLUMN 2: CATALOG -->
+        <div class="column">
+            <h3 class="column-title">Catalog</h3>
+            <div class="section-stack">
+                <a class="nes-btn is-pink" href="https://t.co/7g4WK8EKC8">CH</a>
+                <a class="nes-btn is-purple" href="https://drive.google.com/drive/folders/1hQf2BO3cqMCZCJcfOqj3T_6MKXlIrhjU">Dr. Hamilton✚</a>
+                <a class="nes-btn is-green" href="https://t.co/BVIrS3Rt1M">Xarles</a>
+                <a class="nes-btn is-yellow" href="https://t.co/0Rg7ktddMg">King Charles!</a>
+                <a class="nes-btn is-white" href="https://t.co/phpQB7FWbZ">Hamilton, Charles</a>
+                <a class="nes-btn is-pink" href="https://t.co/ot07IEMeRp">DOOM Williams!</a>
+                <a class="nes-btn is-purple" href="https://t.co/msohYyMmrP">The Talented Mr. Hamilton</a>
+            </div>
+        </div>
 
+        <!-- COLUMN 3: STREAMING & MERCH -->
+        <div class="column">
+            <h3 class="column-title">Stream + Shop</h3>
+            <div class="section-stack">
+                <a class="nes-btn is-green" href="https://my-store-d35f8c.creator-spring.com">MERCHANDISE</a>
+                <a class="nes-btn is-yellow" href="https://open.spotify.com/artist/4jOUE5phvhoCUHQBZ3uMyM?si=2NulYXTBSyW_ClZdXu0Fbg">SPOTIFY</a>
+                <a class="nes-btn is-pink" href="https://music.apple.com/us/artist/charles-hamilton/271583589">APPLE MUSIC</a>
+            </div>
+        </div>
+    </div>
 
+    <!-- NOW PLAYING -->
+    <div class="module">
+        <div class="nes-container with-title is-centered">
+            <p class="title">NOW PLAYING</p>
+            <audio controls style="width: 100%;">
+                <source src="Private_Universe.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </div>
+    </div>
 
-<div class="nes-container with-title is-centered">
-  <p class="title">Main Menu</p>
+    <!-- CONTENT MODULE -->
+    <div class="module">
+        <div class="nes-container with-title is-centered">
+            <p class="title">CONTENT</p>
+            <div class="section-stack" style="max-width: 600px; margin: 0 auto;">
+                <a class="nes-btn is-purple" href="https://enterthehamilton.blogspot.com/">BLOG</a>
+                <a class="nes-btn is-green" href="https://www.youtube.com/@StarCHaserCentral">PODCAST</a>
+                <a class="nes-btn is-yellow" href="https://www.youtube.com/c/thetalentedmrhamilton">YOUTUBE</a>
+                <a class="nes-btn is-pink" href="https://en.wikipedia.org/wiki/Charles_Hamilton_(rapper)">WIKI</a>
+            </div>
+        </div>
+    </div>
 
-<a class="nes-btn is-warning" href="https://t.co/7g4WK8EKC8">CH</a>  
-  <p></p>
-  <a class="nes-btn is-warning" href="https://drive.google.com/drive/folders/1CSpCc09YhTxf7eZ5wAtv_OikoKischaB">#therebirth†</a>  
-  <p></p>
-  <a class="nes-btn is-warning" href="https://drive.google.com/drive/folders/1hQf2BO3cqMCZCJcfOqj3T_6MKXlIrhjU">Dr. Hamilton✚</a>  
-  <p></p>
-  <a class="nes-btn is-warning" href="https://t.co/BVIrS3Rt1M">Xarles</a>  
-  <p></p>
-  <a class="nes-btn is-warning" href="https://t.co/0Rg7ktddMg">King Charles!</a>  
-  <p></p>
-  <a class="nes-btn is-warning" href="https://t.co/phpQB7FWbZ">Hamilton, Charles</a>  
-  <p></p>
-  <a class="nes-btn is-warning" href="https://t.co/ot07IEMeRp">DOOM Williams!</a>  
-  <p></p>
-  <a class="nes-btn is-warning" href="https://t.co/msohYyMmrP">The Talented Mr. Hamilton</a>  
-  <p></p>
-    <p><audio controls autostart="true">
+    <!-- SPECIAL MODULE -->
+    <div class="module">
+        <div class="nes-container with-title is-centered">
+            <p class="title">SPECIAL</p>
+            <div class="section-stack" style="max-width: 600px; margin: 0 auto;">
+                <a class="nes-btn is-purple" href="https://drive.google.com/drive/folders/1egJCIkS-EiIhenFwQ-Gpj3k7a9lAXew8">3rd Eye Magic*</a>
+                <button class="nes-btn is-green" onclick="document.getElementById('dialog-dark-rounded').showModal();">
+                    ENTER ARCHIVE
+                </button>
+                <a class="nes-btn is-yellow" href="https://charleshamilton.app/cdn-cgi/l/email-protection#5f3c3b363b3b262f2d3a2c3a312b2c1f38323e3633713c3032">CONTACT</a>
+                <a class="nes-btn is-white" href="https://t.co/7dQuDMuS11">MORE</a>
+            </div>
+        </div>
+    </div>
 
-      <source src="Private_Universe.mp3" type="audio/mpeg">
-    Your browser does not support the audio element.
-    </audio></p>
-
-   <a class="nes-btn is-success" href="https://my-store-d35f8c.creator-spring.com">MERCHANDISE</a>
-    <p></p>
-      <a class="nes-btn is-error" href="https://drive.google.com/drive/folders/1egJCIkS-EiIhenFwQ-Gpj3k7a9lAXew8">3rd Eye Magic*</a>  
-    <p></p>
-    <a class="nes-btn is-primary" href="https://enterthehamilton.blogspot.com/">BLOG</a>
-    <p></p>
- <a class="nes-btn is-primary" href="https://www.youtube.com/@StarCHaserCentral">PODCAST</a>
-<p></p>
-    <a class="nes-btn is-error" href="https://www.youtube.com/c/thetalentedmrhamilton">YOUTUBE</a>
-  <p></p>
-  <a class="nes-btn is-primary" href="https://en.wikipedia.org/wiki/Charles_Hamilton_(rapper)">WIKI</a>
-<p> <!-- Dark and Rounded dialog -->
-  <section>
-    <button type="button" class="nes-btn is-primary" onclick="document.getElementById('dialog-dark-rounded').showModal();">
-      ENTER ARCHIVE
-    </button>
+    <!-- ARCHIVE MODAL -->
     <dialog class="nes-dialog is-dark is-rounded" id="dialog-dark-rounded">
-      <form method="dialog">
-        <p class="title">ARCHIVAL ZONE</p>
-        <p>  <a class="nes-btn" href="https://archive.org/details/charles-hamilton"><span class="nes-text is-success">ENTER BLUE DOOR</span></a>
-        </p>
-        <p>  <a class="nes-btn" href="https://drive.google.com/drive/folders/1MpraHaFCDULgDUyXQK-oN2orkAicOJZX"><span class="nes-text is-success">ENTER RED DOOR</span></a>
-        </p>
-        <p>  <a class="nes-btn" href="https://drive.google.com/drive/folders/189qY3djgYzDy_xIZ8nfq_DYWrbEl5T93"><span class="nes-text is-success">ENTER GREEN DOOR</span></a>
-        </p>
-  
-        <menu class="dialog-menu">
-          <button class="nes-btn">Cancel</button>
-          <button class="nes-btn is-primary">Confirm</button>
-        </menu>
-      </form>
+        <form method="dialog">
+            <p class="title">ARCHIVAL ZONE</p>
+            <p><a class="nes-btn" href="https://archive.org/details/charles-hamilton"><span class="nes-text is-success">ENTER BLUE DOOR</span></a></p>
+            <p><a class="nes-btn" href="https://drive.google.com/drive/folders/1MpraHaFCDULgDUyXQK-oN2orkAicOJZX"><span class="nes-text is-success">ENTER RED DOOR</span></a></p>
+            <p><a class="nes-btn" href="https://drive.google.com/drive/folders/189qY3djgYzDy_xIZ8nfq_DYWrbEl5T93"><span class="nes-text is-success">ENTER GREEN DOOR</span></a></p>
+            <menu class="dialog-menu">
+                <button class="nes-btn">Cancel</button>
+                <button class="nes-btn is-primary">Confirm</button>
+            </menu>
+        </form>
     </dialog>
-  </section></p> 
-  <p></p>
-  <a class="nes-btn is-success" href="https://open.spotify.com/artist/4jOUE5phvhoCUHQBZ3uMyM?si=2NulYXTBSyW_ClZdXu0Fbg">SPOTIFY</a>
-  <p></p>
-  <a class="nes-btn is-success" href="https://music.apple.com/us/artist/charles-hamilton/271583589">APPLE MUSIC</a>
-<p></p> 
-</div>
-  <p>
-   </p>
-<p></p>
-<p></p>
-<div class="nes-container with-title is-centered">
-  <p class="title">Settings</p>
 
+    <!-- FOOTER -->
+    <div class="footer">
+        <p class="nes-balloon from-right nes-pointer">
+            <span class="nes-text is-primary">CHARLES HAMILTON</span> APP - 2026
+        </p>
+        <img src="https://charleshamilton.app/bowskull.png" alt="Bowskull" class="bowskull" style="margin-top: 15px;">
+    </div>
 
-  <a class="nes-btn" href="mailto:cdiddypresents@gmail.com"><span class="nes-text is-primary">CONTACT</span></a>
-  <p></p>
-  <!-- google drive version "https://t.co/6z93qJgOI6" --> 
- 
-
-  <a class="nes-btn" href="https://t.co/7dQuDMuS11">MORE</a>  
-    
-  
-  </div>
-
-
-
-
-  <p class="nes-balloon from-right nes-pointer"><span class="nes-text is-primary">CHARLES HAMILTON</span> APP - 2025.</p>   <img src="bowskull.png"> 
-
-
-  
-  
-</section>
-</section>
-
+    <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
 </body>
 </html>
